@@ -98,7 +98,7 @@ el = 30;                % view display parameter 2
 
 % Shape and size parameters
 switch pattern_id
-    case 1        
+    case {1,4}        
         subcube_nb = 20;        
     case 2
         subcube_nb = 18; 
@@ -110,9 +110,7 @@ switch pattern_id
         az = -44.8088;
         el = 35.2622;
         cmap = flipud(1-hot);
-        printable_ready = false;
-    case 4
-        subcube_nb = 20;   
+        printable_ready = false;    
     case 5
         subcube_nb = 44;
     case 6
@@ -200,7 +198,7 @@ end
 % Color computation
 switch pattern_id
     case {1,4,5,6,7,8,11,12,13,14}
-        C = max(abs(V(:,1:2)),[],2); % cube basic shape max(X,Y) colormap
+        C = max(abs(V(:,:)),[],2); % cube basic shape max(X,Y) colormap
     case {2,3,9,10,15,16,17,18,19,20,21}
         C = vecnorm(V',2)';       % radial colormap
     otherwise

@@ -1,0 +1,133 @@
+<deployment-project plugin="plugin.toolbox" plugin-version="1.0">
+  <configuration file="C:\Users\Nicolas\Desktop\TMW_contributions\PI3MFT\PI3MFT.prj" location="C:\Users\Nicolas\Desktop\TMW_contributions\PI3MFT" name="PI3MFT" target="target.toolbox" target-name="Package Toolbox">
+    <param.appname>PI3MFT</param.appname>
+    <param.authnamewatermark>Nicolas Douillet</param.authnamewatermark>
+    <param.email>nicolas.douillet9@gmail.com</param.email>
+    <param.company />
+    <param.summary>Printable Iterative 3D Meshed Fractal Toolbox</param.summary>
+    <param.description>One toolbox for IFS (Iterative Function Systems) fractals computing and modelling to be 3D printable ready.</param.description>
+    <param.screenshot>C:\Users\Nicolas\Pictures\Sculptéo\Sierpinski_tetrahedron6.jpg</param.screenshot>
+    <param.version>1.1.1</param.version>
+    <param.output>${PROJECT_ROOT}\PI3MFT.mltbx</param.output>
+    <param.products.name />
+    <param.products.id />
+    <param.products.version />
+    <param.platforms />
+    <param.guid>3317e848-6b61-497e-938c-5fbc56bcc15c</param.guid>
+    <param.exclude.filters />
+    <param.exclude.pcodedmfiles>true</param.exclude.pcodedmfiles>
+    <param.examples />
+    <param.demosxml />
+    <param.apps />
+    <param.registered.apps />
+    <param.docs />
+    <param.getting.started.guide />
+    <param.matlabpath.excludes />
+    <param.javaclasspath.excludes />
+    <param.exported.on.package>false</param.exported.on.package>
+    <param.required.addons />
+    <param.matlab.project.id />
+    <param.matlab.project.name />
+    <param.release.start />
+    <param.release.end />
+    <param.release.current.only>false</param.release.current.only>
+    <param.compatiblity.windows>true</param.compatiblity.windows>
+    <param.compatiblity.macos>true</param.compatiblity.macos>
+    <param.compatiblity.linux>true</param.compatiblity.linux>
+    <param.compatiblity.matlabonline>true</param.compatiblity.matlabonline>
+    <param.installation.map />
+    <param.additional.sw.names />
+    <param.additional.sw.licenses />
+    <param.additional.sw.win.url />
+    <param.additional.sw.mac.url />
+    <param.additional.sw.linux.url />
+    <unset>
+      <param.company />
+      <param.output />
+      <param.products.name />
+      <param.products.id />
+      <param.products.version />
+      <param.platforms />
+      <param.exclude.filters />
+      <param.exclude.pcodedmfiles />
+      <param.examples />
+      <param.demosxml />
+      <param.apps />
+      <param.registered.apps />
+      <param.docs />
+      <param.getting.started.guide />
+      <param.matlabpath.excludes />
+      <param.javaclasspath.excludes />
+      <param.exported.on.package />
+      <param.required.addons />
+      <param.matlab.project.id />
+      <param.matlab.project.name />
+      <param.release.start />
+      <param.release.end />
+      <param.release.current.only />
+      <param.compatiblity.windows />
+      <param.compatiblity.macos />
+      <param.compatiblity.linux />
+      <param.compatiblity.matlabonline />
+      <param.installation.map />
+      <param.additional.sw.names />
+      <param.additional.sw.licenses />
+      <param.additional.sw.win.url />
+      <param.additional.sw.mac.url />
+      <param.additional.sw.linux.url />
+    </unset>
+    <fileset.rootdir>
+      <file>${PROJECT_ROOT}</file>
+    </fileset.rootdir>
+    <fileset.rootfiles>
+      <file>${PROJECT_ROOT}\.git</file>
+      <file>${PROJECT_ROOT}\Copyright_license_&amp;_terms_of_use.txt</file>
+      <file>${PROJECT_ROOT}\cover_img.png</file>
+      <file>${PROJECT_ROOT}\cube_coordinates</file>
+      <file>${PROJECT_ROOT}\cube_face_indices</file>
+      <file>${PROJECT_ROOT}\cube_transformations</file>
+      <file>${PROJECT_ROOT}\desktop.ini</file>
+      <file>${PROJECT_ROOT}\main_PI3MFT.m</file>
+      <file>${PROJECT_ROOT}\other_shapes</file>
+      <file>${PROJECT_ROOT}\PI3MFT_TODO_list.txt</file>
+      <file>${PROJECT_ROOT}\PI3MFT_toolbox_functions_list.txt</file>
+      <file>${PROJECT_ROOT}\Sierpinski_based_shapes</file>
+      <file>${PROJECT_ROOT}\Sierpinski_solid_tetrahedron_iter3_small_256.ico</file>
+      <file>${PROJECT_ROOT}\stereogram_display_example.m</file>
+      <file>${PROJECT_ROOT}\tools</file>
+    </fileset.rootfiles>
+    <fileset.depfun.included />
+    <fileset.depfun.excluded />
+    <fileset.package />
+    <build-deliverables>
+      <file location="${PROJECT_ROOT}" name="PI3MFT.mltbx" optional="false">C:\Users\Nicolas\Desktop\TMW_contributions\PI3MFT\PI3MFT.mltbx</file>
+    </build-deliverables>
+    <workflow />
+    <matlab>
+      <root>C:\Program Files\MATLAB\R2019b</root>
+      <toolboxes>
+        <toolbox name="neuralnetwork" />
+      </toolboxes>
+      <toolbox>
+        <neuralnetwork>
+          <enabled>true</enabled>
+        </neuralnetwork>
+      </toolbox>
+    </matlab>
+    <platform>
+      <unix>false</unix>
+      <mac>false</mac>
+      <windows>true</windows>
+      <win2k>false</win2k>
+      <winxp>false</winxp>
+      <vista>false</vista>
+      <linux>false</linux>
+      <solaris>false</solaris>
+      <osver>10.0</osver>
+      <os32>false</os32>
+      <os64>true</os64>
+      <arch>win64</arch>
+      <matlab>true</matlab>
+    </platform>
+  </configuration>
+</deployment-project>
